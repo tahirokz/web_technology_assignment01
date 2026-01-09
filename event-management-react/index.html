@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Horizon - Event Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1><i class="fas fa-calendar-alt"></i> Event Horizon</h1>
+            <p class="tagline">Your Event Management Solution</p>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Add Event Form -->
+            <section class="add-event">
+                <h2><i class="fas fa-plus-circle"></i> Add New Event</h2>
+                <form id="eventForm">
+                    <div class="form-group">
+                        <label for="eventName"><i class="fas fa-heading"></i> Event Name</label>
+                        <input type="text" id="eventName" placeholder="Enter event name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="eventDate"><i class="fas fa-calendar-day"></i> Event Date</label>
+                        <input type="date" id="eventDate" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="eventDescription"><i class="fas fa-align-left"></i> Event Description</label>
+                        <textarea id="eventDescription" rows="4" placeholder="Describe your event" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn primary-btn">
+                        <i class="fas fa-plus"></i> Add Event
+                    </button>
+                    
+                    <div id="message" class="message"></div>
+                </form>
+            </section>
+
+            <!-- Search Section -->
+            <section class="search-section">
+                <h2><i class="fas fa-search"></i> Search Events</h2>
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search events by name or date">
+                    <button id="clearSearch" class="btn secondary-btn">
+                        <i class="fas fa-times"></i> Clear
+                    </button>
+                </div>
+            </section>
+
+            <!-- Events Display -->
+            <section class="events-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-list"></i> All Events</h2>
+                    <div class="event-count">
+                        <span id="eventCount">0</span> events
+                    </div>
+                </div>
+                
+                <div id="eventsContainer" class="events-container">
+                    <!-- Events will be loaded here -->
+                </div>
+                
+                <div id="noEvents" class="no-events">
+                    <i class="fas fa-calendar-times"></i>
+                    <h3>No Events Found</h3>
+                    <p>Add your first event using the form above!</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <p>&copy; <span id="currentYear">2024</span> Event Horizon</p>
+                <p>Developed by <strong>Tahir Hussain</strong></p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
